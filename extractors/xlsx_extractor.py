@@ -16,25 +16,28 @@ def extract_xlsx(file_path):
 
     for sheet in workbook.worksheets:
 
-        for row in sheet.iter_rows():
+        rows = list(sheet.iter_rows(values_only=True))
 
-            row_values = []
+        if not rows:
+            continue
 
-            for cell in row:
-                row_values.append(cell.value)
+        headers = list(rows[0])
 
-            if any(value is not None for value in row_values):
+        for row_number, row in enumerate(rows, start=1):
 
-                extracted_data["extracted_content"].append({
-                    "type": "row",
-                    "values": row_values,
-                    "source_location": {
-                        "sheet": sheet.title,
-                        "cell_range": (
-                            f"{row[0].coordinate}:{row[-1].coordinate}"
-                        )
-                    }
-                })
+            if not any(value is not None for value in row):
+                continue
+
+            extracted_data["extracted_content"].append({
+                "type": "row",
+                "sheet_name": sheet.title,
+                "headers": headers,
+                "values": list(row),
+                "source_location": {
+                    "sheet": sheet.title,
+                    "cell_range": f"A{row_number}:{sheet.max_column and sheet.cell(row_number, sheet.max_column).coordinate}"
+                }
+            })
 
     workbook.close()
 

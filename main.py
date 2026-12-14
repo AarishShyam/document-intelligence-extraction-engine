@@ -8,42 +8,41 @@ from extractors.xlsx_extractor import extract_xlsx
 from extractors.md_extractor import extract_md
 
 
-documents = []
+extractors = {
+    ".pdf": ("PDF", extract_pdf),
+    ".docx": ("DOCX", extract_docx),
+    ".xlsx": ("XLSX", extract_xlsx),
+    ".md": ("MD", extract_md)
+}
 
-# Find PDF files
-for file_path in Path("sample_documents").glob("*.pdf"):
-    documents.append(("PDF", file_path))
+sample_folder = Path("sample_documents")
+output_folder = Path("output")
 
-# Find Word files
-for file_path in Path("sample_documents").glob("*.docx"):
-    documents.append(("DOCX", file_path))
+if not sample_folder.exists():
+    print("Error: sample_documents folder not found.")
+    raise SystemExit(1)
 
-# Find Excel files
-for file_path in Path("sample_documents").glob("*.xlsx"):
-    documents.append(("XLSX", file_path))
+output_folder.mkdir(exist_ok=True)
 
-# Find Markdown files
-for file_path in Path("sample_documents").glob("*.md"):
-    documents.append(("MD", file_path))
+for file_path in sample_folder.iterdir():
 
+    if not file_path.is_file():
+        continue
 
-# Extract information from all documents
-for file_type, file_path in documents:
+    extension = file_path.suffix.lower()
+
+    if extension not in extractors:
+        print(f"Unsupported file: {file_path.name}")
+        print("--------------------------------")
+        continue
+
+    file_type, extractor = extractors[extension]
+
+    output_name = f"extracted_{file_path.stem}.json"
+    output_path = output_folder / output_name
 
     try:
-        if file_type == "PDF":
-            extracted_data = extract_pdf(file_path)
-
-        elif file_type == "DOCX":
-            extracted_data = extract_docx(file_path)
-
-        elif file_type == "XLSX":
-            extracted_data = extract_xlsx(file_path)
-
-        elif file_type == "MD":
-            extracted_data = extract_md(file_path)
-
-        output_path = Path("output") / f"extracted_{file_type.lower()}.json"
+        extracted_data = extractor(file_path)
 
         with open(output_path, "w", encoding="utf-8") as file:
             json.dump(
@@ -59,6 +58,18 @@ for file_type, file_path in documents:
         print("JSON saved to:", output_path)
 
     except Exception as error:
-        print(f"Error processing {file_path.name}: {error}")
+        error_data = {
+            "source": file_path.name,
+            "content_type": file_type,
+            "status": "failed",
+            "error": str(error),
+            "extracted_content": []
+        }
+
+        with open(output_path, "w", encoding="utf-8") as file:
+            json.dump(error_data, file, indent=4)
+
+        print(f"Extraction failed: {file_path.name}")
+        print("Reason:", error)
 
     print("--------------------------------")

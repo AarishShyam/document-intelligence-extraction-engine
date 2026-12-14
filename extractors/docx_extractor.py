@@ -1,10 +1,7 @@
-
 from pathlib import Path
 from docx import Document
 
-
 def extract_docx(file_path):
-
     document = Document(file_path)
 
     extracted_data = {
@@ -17,7 +14,6 @@ def extract_docx(file_path):
     current_section = "Introduction"
 
     for index, paragraph in enumerate(document.paragraphs, start=1):
-
         text = paragraph.text.strip()
 
         if not text:
@@ -37,6 +33,26 @@ def extract_docx(file_path):
             "source_location": {
                 "section": current_section,
                 "paragraph_number": index
+            }
+        })
+
+    for table_number, table in enumerate(document.tables, start=1):
+        table_data = []
+
+        for row in table.rows:
+            row_data = []
+
+            for cell in row.cells:
+                row_data.append(cell.text.strip())
+
+            table_data.append(row_data)
+
+        extracted_data["extracted_content"].append({
+            "type": "table",
+            "rows": table_data,
+            "source_location": {
+                "section": current_section,
+                "table_number": table_number
             }
         })
 
