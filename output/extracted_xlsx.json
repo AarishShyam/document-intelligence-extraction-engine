@@ -1,0 +1,341 @@
+{
+    "source": "sample_data.xlsx",
+    "content_type": "XLSX",
+    "status": "success",
+    "extracted_content": [
+        {
+            "type": "row",
+            "values": [
+                "Order ID",
+                "Date",
+                "Customer",
+                "Region",
+                "Product",
+                "Quantity",
+                "Unit Price ($)",
+                "Total ($)"
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A1:H1"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1001",
+                "2026-11-02 00:00:00",
+                "Aarav Mehta",
+                "West",
+                "Laptop",
+                2,
+                750,
+                1500
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A2:H2"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1002",
+                "2026-11-04 00:00:00",
+                "Priya Nair",
+                "South",
+                "Monitor",
+                3,
+                220,
+                660
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A3:H3"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1003",
+                "2026-11-07 00:00:00",
+                "Rohan Desai",
+                "North",
+                "Keyboard",
+                10,
+                35,
+                350
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A4:H4"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1004",
+                "2026-11-09 00:00:00",
+                "Sneha Kulkarni",
+                "West",
+                "Mouse",
+                15,
+                18,
+                270
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A5:H5"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1005",
+                "2026-11-12 00:00:00",
+                "Vikram Singh",
+                "North",
+                "Laptop",
+                1,
+                750,
+                750
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A6:H6"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1006",
+                "2026-11-15 00:00:00",
+                "Anjali Rao",
+                "South",
+                "Headphones",
+                5,
+                60,
+                300
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A7:H7"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1007",
+                "2026-11-18 00:00:00",
+                "Karan Shah",
+                "East",
+                "Monitor",
+                2,
+                220,
+                440
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A8:H8"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1008",
+                "2026-11-21 00:00:00",
+                "Meera Iyer",
+                "East",
+                "Keyboard",
+                8,
+                35,
+                280
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A9:H9"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1009",
+                "2026-11-24 00:00:00",
+                "Aarav Mehta",
+                "West",
+                "Headphones",
+                4,
+                60,
+                240
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A10:H10"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1010",
+                "2026-11-27 00:00:00",
+                "Divya Patil",
+                "West",
+                "Laptop",
+                3,
+                750,
+                2250
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A11:H11"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1011",
+                "2026-12-01 00:00:00",
+                "Rahul Verma",
+                "North",
+                "Mouse",
+                20,
+                18,
+                360
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A12:H12"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "ORD-1012",
+                "2026-12-05 00:00:00",
+                "Priya Nair",
+                "South",
+                "Laptop",
+                1,
+                750,
+                750
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A13:H13"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "Total",
+                null,
+                null,
+                null,
+                null,
+                74,
+                null,
+                8150
+            ],
+            "source_location": {
+                "sheet": "Sales Data",
+                "cell_range": "A14:H14"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "Sales by Region",
+                null,
+                null
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A1:C1"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "Region",
+                "Orders",
+                "Total Sales ($)"
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A3:C3"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "North",
+                3,
+                1460
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A4:C4"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "South",
+                3,
+                1710
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A5:C5"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "East",
+                2,
+                720
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A6:C6"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "West",
+                4,
+                4260
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A7:C7"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "Total",
+                12,
+                8150
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A8:C8"
+            }
+        },
+        {
+            "type": "row",
+            "values": [
+                "Note: All data is fictional sample data. Blue values are inputs; black are formulas.",
+                null,
+                null
+            ],
+            "source_location": {
+                "sheet": "Summary",
+                "cell_range": "A10:C10"
+            }
+        }
+    ]
+}

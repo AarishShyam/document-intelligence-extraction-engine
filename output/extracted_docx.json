@@ -1,0 +1,63 @@
+{
+    "source": "Title Page  - End Term Paper-2.docx",
+    "content_type": "DOCX",
+    "status": "success",
+    "extracted_content": [
+        {
+            "type": "paragraph",
+            "text": "Academic Year: 2025-26",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 2
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Centre: Centre For Buddhist Studies / Dept. Of Ancient Indian History, Culture and Archaeology",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 3
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Class:   IT(I)",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 5
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Year:1st Year   Semester: II",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 6
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Course Name: Travelling Stories(Basket Course)",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 8
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Seat Number: 16010425106",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 10
+            }
+        },
+        {
+            "type": "paragraph",
+            "text": "Title of End Term Assignment: Shiva and Vishnu in Brahmanical Art of Southeast Asia",
+            "source_location": {
+                "section": "Introduction",
+                "paragraph_number": 13
+            }
+        }
+    ]
+}

@@ -1,0 +1,1003 @@
+{
+    "source": "sample.md",
+    "content_type": "MD",
+    "status": "success",
+    "extracted_content": [
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 1
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Sample Markdown File"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 1
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 2
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "A short document showing the most common Markdown features."
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 3
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 4
+            }
+        },
+        {
+            "type": "thematic_break",
+            "content": {
+                "type": "thematic_break"
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 5
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Sample Markdown File",
+                "block_number": 6
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "1. Text Formatting"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 7
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 8
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "This is "
+                    },
+                    {
+                        "type": "strong",
+                        "children": [
+                            {
+                                "type": "text",
+                                "raw": "bold"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "raw": ", this is "
+                    },
+                    {
+                        "type": "emphasis",
+                        "children": [
+                            {
+                                "type": "text",
+                                "raw": "italic"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "raw": ", this is "
+                    },
+                    {
+                        "type": "emphasis",
+                        "children": [
+                            {
+                                "type": "strong",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "bold and italic"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "text",
+                        "raw": ", and this is ~~strikethrough~~."
+                    },
+                    {
+                        "type": "softbreak"
+                    },
+                    {
+                        "type": "text",
+                        "raw": "You can also write "
+                    },
+                    {
+                        "type": "codespan",
+                        "raw": "inline code"
+                    },
+                    {
+                        "type": "text",
+                        "raw": " within a sentence."
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 9
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 10
+            }
+        },
+        {
+            "type": "block_quote",
+            "content": {
+                "type": "block_quote",
+                "children": [
+                    {
+                        "type": "paragraph",
+                        "children": [
+                            {
+                                "type": "text",
+                                "raw": "This is a blockquote. It is useful for highlighting quotes or notes."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 11
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "1. Text Formatting",
+                "block_number": 12
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "2. Lists"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "2. Lists",
+                "block_number": 13
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "2. Lists",
+                "block_number": 14
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 3
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Unordered list"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "Unordered list",
+                "block_number": 15
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Unordered list",
+                "block_number": 16
+            }
+        },
+        {
+            "type": "list",
+            "content": {
+                "type": "list",
+                "children": [
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Apples"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Bananas"
+                                    }
+                                ]
+                            },
+                            {
+                                "type": "list",
+                                "children": [
+                                    {
+                                        "type": "list_item",
+                                        "children": [
+                                            {
+                                                "type": "block_text",
+                                                "children": [
+                                                    {
+                                                        "type": "text",
+                                                        "raw": "Cavendish"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "type": "list_item",
+                                        "children": [
+                                            {
+                                                "type": "block_text",
+                                                "children": [
+                                                    {
+                                                        "type": "text",
+                                                        "raw": "Plantain"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "tight": true,
+                                "bullet": "-",
+                                "attrs": {
+                                    "depth": 1,
+                                    "ordered": false
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Cherries"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "tight": true,
+                "bullet": "-",
+                "attrs": {
+                    "depth": 0,
+                    "ordered": false
+                }
+            },
+            "source_location": {
+                "section": "Unordered list",
+                "block_number": 17
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 3
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Ordered list"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "Ordered list",
+                "block_number": 18
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Ordered list",
+                "block_number": 19
+            }
+        },
+        {
+            "type": "list",
+            "content": {
+                "type": "list",
+                "children": [
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Wake up"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Write some Markdown"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "Enjoy the rest of the day"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "tight": true,
+                "bullet": ".",
+                "attrs": {
+                    "depth": 0,
+                    "ordered": true
+                }
+            },
+            "source_location": {
+                "section": "Ordered list",
+                "block_number": 20
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 3
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Task list"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "Task list",
+                "block_number": 21
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "Task list",
+                "block_number": 22
+            }
+        },
+        {
+            "type": "list",
+            "content": {
+                "type": "list",
+                "children": [
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "["
+                                    },
+                                    {
+                                        "type": "text",
+                                        "raw": "x] Create a sample file"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "["
+                                    },
+                                    {
+                                        "type": "text",
+                                        "raw": "x] Add some formatting"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "["
+                                    },
+                                    {
+                                        "type": "text",
+                                        "raw": " ] Share it with a friend"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "tight": true,
+                "bullet": "-",
+                "attrs": {
+                    "depth": 0,
+                    "ordered": false
+                }
+            },
+            "source_location": {
+                "section": "Task list",
+                "block_number": 23
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "3. Links and Images"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "3. Links and Images",
+                "block_number": 24
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "3. Links and Images",
+                "block_number": 25
+            }
+        },
+        {
+            "type": "list",
+            "content": {
+                "type": "list",
+                "children": [
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "A link: "
+                                    },
+                                    {
+                                        "type": "link",
+                                        "children": [
+                                            {
+                                                "type": "text",
+                                                "raw": "Markdown Guide"
+                                            }
+                                        ],
+                                        "attrs": {
+                                            "url": "https://www.markdownguide.org"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "type": "list_item",
+                        "children": [
+                            {
+                                "type": "block_text",
+                                "children": [
+                                    {
+                                        "type": "text",
+                                        "raw": "An image: "
+                                    },
+                                    {
+                                        "type": "codespan",
+                                        "raw": "![Alt text](path/to/image.png)"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "tight": true,
+                "bullet": "-",
+                "attrs": {
+                    "depth": 0,
+                    "ordered": false
+                }
+            },
+            "source_location": {
+                "section": "3. Links and Images",
+                "block_number": 26
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "4. Table"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "4. Table",
+                "block_number": 27
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "4. Table",
+                "block_number": 28
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "| Name   | Role      | City      |"
+                    },
+                    {
+                        "type": "softbreak"
+                    },
+                    {
+                        "type": "text",
+                        "raw": "|--------|-----------|-----------|"
+                    },
+                    {
+                        "type": "softbreak"
+                    },
+                    {
+                        "type": "text",
+                        "raw": "| Aarav  | Developer | Pune      |"
+                    },
+                    {
+                        "type": "softbreak"
+                    },
+                    {
+                        "type": "text",
+                        "raw": "| Priya  | Designer  | Bengaluru |"
+                    },
+                    {
+                        "type": "softbreak"
+                    },
+                    {
+                        "type": "text",
+                        "raw": "| Rohan  | Manager   | Mumbai    |"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "4. Table",
+                "block_number": 29
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "4. Table",
+                "block_number": 30
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "5. Code Block"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "5. Code Block",
+                "block_number": 31
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "5. Code Block",
+                "block_number": 32
+            }
+        },
+        {
+            "type": "block_code",
+            "content": {
+                "type": "block_code",
+                "raw": "def greet(name):\n    return f\"Hello, {name}!\"\n\nprint(greet(\"World\"))\n",
+                "style": "fenced",
+                "marker": "```",
+                "attrs": {
+                    "info": "python"
+                }
+            },
+            "source_location": {
+                "section": "5. Code Block",
+                "block_number": 33
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "5. Code Block",
+                "block_number": 34
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "6. Horizontal Rule"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 35
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 36
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Use three dashes, asterisks, or underscores to create a divider:"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 37
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 38
+            }
+        },
+        {
+            "type": "thematic_break",
+            "content": {
+                "type": "thematic_break"
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 39
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "6. Horizontal Rule",
+                "block_number": 40
+            }
+        },
+        {
+            "type": "heading",
+            "content": {
+                "type": "heading",
+                "attrs": {
+                    "level": 2
+                },
+                "style": "axt",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "7. Footnote and Notes"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 41
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 42
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "Markdown is lightweight and easy to learn."
+                    },
+                    {
+                        "type": "text",
+                        "raw": "["
+                    },
+                    {
+                        "type": "text",
+                        "raw": "^1]"
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 43
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 44
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "text",
+                        "raw": "["
+                    },
+                    {
+                        "type": "text",
+                        "raw": "^1]: Footnotes are supported by many, but not all, Markdown renderers."
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 45
+            }
+        },
+        {
+            "type": "blank_line",
+            "content": {
+                "type": "blank_line"
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 46
+            }
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "type": "paragraph",
+                "children": [
+                    {
+                        "type": "emphasis",
+                        "children": [
+                            {
+                                "type": "text",
+                                "raw": "Last updated: December 2026"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "source_location": {
+                "section": "7. Footnote and Notes",
+                "block_number": 47
+            }
+        }
+    ]
+}
