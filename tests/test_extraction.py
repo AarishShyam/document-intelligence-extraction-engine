@@ -109,6 +109,7 @@ This is a test paragraph.
         result = extract_pdf(self.pdf_path)
 
         self.assertEqual(result["status"], "success")
+
         self.assertTrue(
             any(item["type"] == "text" for item in result["extracted_content"])
         )
@@ -125,11 +126,23 @@ This is a test paragraph.
         result = extract_docx(self.docx_path)
 
         self.assertEqual(result["status"], "success")
+
         self.assertTrue(
             any(item["type"] == "heading" for item in result["extracted_content"])
         )
+
         self.assertTrue(
             any(item["type"] == "table" for item in result["extracted_content"])
+        )
+
+        self.assertIn(
+            "Student Report",
+            str(result["extracted_content"])
+        )
+
+        self.assertIn(
+            "Aarish",
+            str(result["extracted_content"])
         )
 
     def test_xlsx_extraction(self):
