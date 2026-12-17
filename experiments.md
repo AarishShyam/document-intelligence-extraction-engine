@@ -223,12 +223,12 @@ Created a Python validation script to check:
 
 | Metric | Result |
 |---|---:|
-| JSON files checked | 10 |
-| Valid files | 10 |
+| JSON files checked | 11 |
+| Valid files | 11 |
 | Invalid files | 0 |
 
 ### Conclusion
-All 10 generated JSON files passed structural validation.
+All 11 generated JSON files passed structural validation.
 
 The validation confirmed consistent JSON output across
 successful and failed extraction cases.
@@ -237,3 +237,65 @@ successful and failed extraction cases.
 Structural validation does not guarantee that all extracted
 text, tables or source locations are factually accurate.
 
+
+
+## 11. Experiment 8: Markdown Output Readability Improvement
+
+### Objective
+Improve the readability of extracted Markdown lists and tables.
+
+### Improvement
+- Skip blank-line tokens.
+- Display list items on separate lines.
+- Separate table cells using pipe separators.
+- Preserve the original AST structure in the content field.
+
+### Test Dataset
+Used an unseen synthetic Markdown document containing headings,
+paragraphs, a three-item list and a table with three data rows.
+
+### Results
+The extracted JSON displayed readable list items and table rows.
+All four automated unit tests passed.
+
+### Limitations
+This improvement focuses on readability and representation,
+not semantic extraction accuracy. Nested lists and complex
+Markdown structures require further evaluation.
+
+## 12. Latest Evaluation Results
+
+### Automated Benchmark
+
+| Format | Passed | Total |
+|---|---:|---:|
+| PDF | 4 | 4 |
+| DOCX | 2 | 2 |
+| XLSX | 3 | 3 |
+| Markdown | 2 | 2 |
+| Total | 11 | 11 |
+
+Selected expected-value checks passed: 100%.
+
+### JSON Validation
+
+| Metric | Result |
+|---|---:|
+| JSON files checked | 11 |
+| Valid files | 11 |
+| Invalid files | 0 |
+
+### Automated Unit Tests
+
+| Metric | Result |
+|---|---:|
+| Tests passed | 4 |
+| Tests failed | 0 |
+
+### Overall Conclusion
+
+The latest evaluation confirms successful operation on the
+tested synthetic documents across all four supported formats.
+
+These results do not establish perfect extraction accuracy
+across arbitrary real-world documents.
