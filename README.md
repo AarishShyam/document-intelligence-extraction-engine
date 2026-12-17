@@ -1,17 +1,12 @@
-
 # Document Intelligence & Extraction Engine
 
-A Python-based document extraction engine that extracts structured,
-machine-readable information from PDF, Word, Excel and Markdown files.
+A Python-based document extraction engine that extracts structured, machine-readable information from PDF, Word, Excel and Markdown files.
 
 ## Project Overview
 
-The purpose of this project is to build a prototype that can process
-different document formats and convert their contents into a consistent
-JSON structure.
+The purpose of this project is to build a prototype that can process different document formats and convert their contents into a consistent JSON structure.
 
-The engine extracts text, headings, paragraphs, lists, tables and
-spreadsheet rows while preserving useful source-location information.
+The engine extracts text, headings, paragraphs, lists, tables and spreadsheet rows while preserving useful source-location information.
 
 ## Supported Formats
 
@@ -40,14 +35,17 @@ document-intelligence-extraction-engine/
 ├── output/
 │
 ├── main.py
+├── benchmark.py
+├── pdf_comparison.py
+├── validate_outputs.py
+├── create_test_pdf.py
 ├── requirements.txt
 ├── experiments.md
 ├── README.md
 └── .gitignore
 ```
 
-Note: The sample_documents and output folders are used locally.
-They are excluded from the Git repository.
+Note: The `sample_documents` and `output` folders are used locally and are excluded from the Git repository.
 
 ## Technologies Used
 
@@ -92,7 +90,7 @@ python -m pip install -r requirements.txt
 
 ## Running the Project
 
-Place supported documents inside the sample_documents folder.
+Place supported documents inside the `sample_documents` folder.
 
 Run:
 
@@ -100,8 +98,7 @@ Run:
 python main.py
 ```
 
-The engine processes the documents and saves the extracted JSON
-files inside the output folder.
+The engine processes the documents and saves the extracted JSON files inside the `output` folder.
 
 ## Running Tests
 
@@ -111,17 +108,55 @@ Run the automated test suite:
 python -m unittest discover -s tests -v
 ```
 
-The tests generate temporary synthetic documents for all four
-supported formats.
+The tests generate temporary synthetic documents for all four supported formats.
+
+## Benchmarking and Evaluation
+
+Run the automated extraction benchmark:
+
+```bash
+python benchmark.py
+```
+
+The benchmark checks selected expected values from synthetic documents across all four supported formats.
+
+The latest evaluation passed all 11 selected checks.
+
+Run the PDF extraction comparison:
+
+```bash
+python pdf_comparison.py
+```
+
+This compares baseline PyMuPDF text extraction against the improved approach using PyMuPDF and pdfplumber for structured table extraction.
+
+Run JSON output validation:
+
+```bash
+python validate_outputs.py
+```
+
+This checks the generated JSON files for required fields, valid extraction status and source-location information.
+
+Refer to `experiments.md` for detailed experimental results, improvements and limitations.
+
+**Evaluation note:** The 11/11 benchmark result represents the selected checks passing. It does not indicate 100% extraction accuracy across all possible documents.
 
 ## Output Structure
 
 Each processed document produces a JSON file containing:
 
-- source: Original document filename.
-- content_type: Document format.
-- status: Extraction success or failure.
-- extracted_content: Extracted information and source locations.
+- `source`: Original document filename.
+- `content_type`: Document format.
+- `status`: Extraction success or failure.
+- `extracted_content`: Extracted information and source locations.
+
+Source-location information varies by format:
+
+- PDF: Page number.
+- DOCX: Section and paragraph or table number.
+- XLSX: Sheet name and cell range.
+- Markdown: Section and block number.
 
 Example:
 
@@ -144,21 +179,9 @@ Example:
 
 ## Error Handling
 
-The engine identifies unsupported file formats and handles
-corrupted or unreadable documents.
+The engine identifies unsupported file formats and handles corrupted or unreadable documents.
 
-Errors are recorded in JSON output without stopping the
-processing of other supported documents.
-
-## Experiments and Evaluation
-
-Refer to [experiments.md](experiments.md) for details about:
-
-- PDF table extraction improvements.
-- Error-handling experiments.
-- Excel and Markdown extraction.
-- Automated test results.
-- Current limitations.
+Errors are recorded in JSON output without stopping the processing of other documents.
 
 ## Limitations
 
@@ -166,6 +189,7 @@ Refer to [experiments.md](experiments.md) for details about:
 - Scanned PDFs are not currently processed using OCR.
 - Excel extraction assumes the first row contains column headers.
 - Complex document layouts may require additional processing.
+- The benchmark uses a limited set of synthetic documents and selected expected-value checks.
 
 ## Future Improvements
 
